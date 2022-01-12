@@ -2,15 +2,13 @@ QuickShop uses the *Translation Override* system to process the translations.
 
 Translation Override system allows QuickShop to use translations in both cloud service and local customization files.
 
-## Get the original file from Crowdin
+## Get the original file from Github
 
-Before using the override system, You must get the original translation file from the Crowdin (because the local override file is an empty file).
+Before using the override system, You must get the original translation file from the Github(because the local override file is an empty file).
 
-[Open Crowdin Project](https://crowdin.com/project/quickshop-reremake)
+[Click Here](https://github.com/PotatoCraft-Studio/QuickShop-Reremake/tree/master/crowdin/lang)
 
 Search your locale and click in, then download the translation.
-
-![Download the translation from Crowdin](https://i.loli.net/2021/11/05/GtI1uxkCSTERUL2.png)
 
 ## Override the OTA translation
 
