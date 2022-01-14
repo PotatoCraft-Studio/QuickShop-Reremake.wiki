@@ -14,7 +14,7 @@ QuickShop won't help you backup anything, you must do it by yourself.
 * Your database structure will be upgraded and cannot be read by older versions.
   * That means if you don't have a backup of your files, you will cannot back to older QuickShop versions anymore.
 * QuickShop now uses an adaptive translation system, the display language will follow the player client language setting. 
-  * `messages.json` has been deprecated, migrate to [new override translation system](https://github.com/Ghost-chu/QuickShop-Reremake/wiki/Use-translation-override-system) or still use [static language system](https://github.com/Ghost-chu/QuickShop-Reremake/wiki/Use-static-language-for-QuickShop).
+  * `messages.json` has been deprecated, migrate to [new override translation system](https://github.com/PotatoCraft-Studio/QuickShop-Reremake/wiki/Use-translation-override-system) or still use [static language system](https://github.com/PotatoCraft-Studio/QuickShop-Reremake/wiki/Use-static-language-for-QuickShop).
   * Recommend installing [NBTAPI](https://www.spigotmc.org/resources/nbt-api.7939/) to make sure the sign display is correct.
     * When you update your server to new builds/versions, you also need to update the NBTAPI.
 * All APIs have been rewritten.
@@ -35,5 +35,5 @@ If you have heavily customized translation file (`messages.json`) before, it sho
 
 Open that file, Ctrl+A, Ctrl+C to copy the content inside.
 
-Following [override translation system guide](https://github.com/Ghost-chu/QuickShop-Reremake/wiki/Use-translation-override-system) or [static language system guide](https://github.com/Ghost-chu/QuickShop-Reremake/wiki/Use-static-language-for-QuickShop) to setup translation files.
+Following [override translation system guide](https://github.com/PotatoCraft-Studio/QuickShop-Reremake/wiki/Use-translation-override-system) or [static language system guide](https://github.com/PotatoCraft-Studio/QuickShop-Reremake/wiki/Use-static-language-for-QuickShop) to setup translation files.
 If you're really lazy, you can choose to directly paste everything into the new override file. But may cause some problems.
