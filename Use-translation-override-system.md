@@ -22,9 +22,11 @@ Copy the key and values from the original translation to override the file, then
 
 ![Demo](https://i.loli.net/2021/11/05/a1PtHRgB7eSTXcV.png)
 
+*This picture shows the simplest case. If the string inside a section, you need also add structure. Feel free ask the developer.*
+
 It also supports overriding the text in the section.
 
-Translation support [MineDown Syntax](https://github.com/Phoenix616/MineDown#syntax)
+Translation support [MineDown Syntax](https://github.com/Phoenix616/MineDown#syntax)  
 
 ## Make it work
 
