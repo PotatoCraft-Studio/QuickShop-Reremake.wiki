@@ -13,10 +13,10 @@ There is home page, the wiki still work in progress!
 # Add QuickShop to your project
 ````XML
  <repositories>
-        <repository>
-            <id>Ghost_chu</id>
-            <url>https://raw.githubusercontent.com/Ghost-chu/maven-repo/master</url>
-        </repository>
+  <repository>
+    <id>quickshop-repo</id>
+    <url>https://repo.codemc.io/repository/maven-public/</url>
+  </repository>
  </repositories>
     <dependencies>
         <dependency>
