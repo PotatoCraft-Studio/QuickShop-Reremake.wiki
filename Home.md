@@ -3,7 +3,7 @@ Welcome to the QuickShop-Reremake wiki!
 There is home page, the wiki still work in progress!
 
 # Contribute to the wiki
-1. Clone this wiki with `https://github.com/Ghost-chu/QuickShop-Reremake.wiki.git` locally.
+1. Clone this wiki with `https://github.com/PotatoCraft-Studio/QuickShop-Reremake.wiki.git` locally.
 2. Edit it.
 3. Add to git with `git add <files/.>`.
 4. Create commit with `git commit -m <content>`.
