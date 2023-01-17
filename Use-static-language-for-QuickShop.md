@@ -29,7 +29,7 @@ enabled-languages:
 
 ## Make it work
 
-Execute command `/qs reload` and it should works now.
+Execute command `/qs reload`and `/qs reset lang` and it should works now.
 
 ## Updating
 
